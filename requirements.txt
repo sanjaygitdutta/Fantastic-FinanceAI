@@ -1,0 +1,45 @@
+# --- Core Framework ---
+fastapi>=0.111.0
+uvicorn>=0.30.1
+pydantic>=2.7.4
+python-multipart>=0.0.9
+pydantic-settings>=2.3.0
+
+# --- Data Processing & Multimodal Engine ---
+pandas>=2.2.2
+numpy>=1.26.4
+scikit-learn>=1.5.0
+moviepy>=1.0.3
+librosa>=0.10.2
+openai-whisper>=20231117
+opencv-python>=4.10.0
+deepface>=0.0.92
+pdf2image>=1.17.0
+pyannote.audio>=3.1.1
+torch>=2.2.0
+torchaudio>=2.2.0
+
+# --- LLM & AI Reasoning ---
+google-genai>=0.2.0
+langchain>=0.2.14
+langchain-core>=0.2.33
+
+# --- External Services & Real-Time Data ---
+polygon-api-client>=1.1.2
+redis>=5.0.4
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.29
+requests>=2.31.0
+
+# --- Task Orchestration ---
+celery>=5.4.0
+
+# --- UI & Visualization ---
+streamlit>=1.35.0
+plotly>=5.22.0
+reportlab>=4.1.0
+
+# --- Utilities & Testing ---
+python-dotenv>=1.0.1
+loguru>=0.7.2
+pytest>=8.2.2
